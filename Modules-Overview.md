@@ -1,3 +1,5 @@
+<a href="https://github.com/DevsDaddy/GameShield/wiki/">![Welcome to GameShield Wiki](https://github.com/DevsDaddy/GameShield/blob/wiki_visuals/docsHeader.png?raw=true)</a>
+
 # GameShield Modules
 [WIP]
 
