@@ -17,3 +17,5 @@
 
 ## Support Me
 Do you like Game Shield? <a href="https://boosty.to/devsdaddy">You can thank me by buying me a beer</a>.
+
+![GameShield Wiki](https://github.com/DevsDaddy/GameShield/blob/wiki_visuals/footerImage.png?raw=true)
