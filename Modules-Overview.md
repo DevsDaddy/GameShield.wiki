@@ -11,6 +11,10 @@ You can connect modules either **manually in Runtime** (by activating modules in
 ***
 
 ## Memory Protection
+### About
+[WIP]
+
+### How it works
 [WIP]
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Memory-Protector">View Documentation</a>
@@ -18,6 +22,10 @@ You can connect modules either **manually in Runtime** (by activating modules in
 ***
 
 ## Injection Scanner
+### About
+[WIP]
+
+### How it works
 [WIP]
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Injection-Scanner">View Documentation</a>
@@ -25,6 +33,10 @@ You can connect modules either **manually in Runtime** (by activating modules in
 ***
 
 ## Secured Saves
+### About
+[WIP]
+
+### How it works
 [WIP]
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Secured-Game-Saves">View Documentation</a>
@@ -32,6 +44,10 @@ You can connect modules either **manually in Runtime** (by activating modules in
 ***
 
 ## SpeedHack Detector
+### About
+[WIP]
+
+### How it works
 [WIP]
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/SpeedHack-Detector">View Documentation</a>
@@ -39,6 +55,10 @@ You can connect modules either **manually in Runtime** (by activating modules in
 ***
 
 ## Teleport Detector
+### About
+[WIP]
+
+### How it works
 [WIP]
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Teleport-Detector">View Documentation</a>
@@ -46,6 +66,10 @@ You can connect modules either **manually in Runtime** (by activating modules in
 ***
 
 ## Wallhack Protector
+### About
+[WIP]
+
+### How it works
 [WIP]
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/WallHack-Detector">View Documentation</a>
@@ -53,6 +77,10 @@ You can connect modules either **manually in Runtime** (by activating modules in
 ***
 
 ## TimeSkip Protector
+### About
+[WIP]
+
+### How it works
 [WIP]
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Time-Skip-Detector">View Documentation</a>
@@ -60,6 +88,10 @@ You can connect modules either **manually in Runtime** (by activating modules in
 ***
 
 ## Rewarded Captcha
+### About
+[WIP]
+
+### How it works
 [WIP]
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Rewarded-Captcha">View Documentation</a>
@@ -67,6 +99,10 @@ You can connect modules either **manually in Runtime** (by activating modules in
 ***
 
 ## Secured Requests
+### About
+[WIP]
+
+### How it works
 [WIP]
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Secured-Web-Request">View Documentation</a>
@@ -74,6 +110,10 @@ You can connect modules either **manually in Runtime** (by activating modules in
 ***
 
 ## Cheating Reporting
+### About
+[WIP]
+
+### How it works
 [WIP]
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Cheating-Reporting">View Documentation</a>
