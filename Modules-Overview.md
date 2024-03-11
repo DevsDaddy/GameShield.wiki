@@ -14,10 +14,14 @@ You can connect modules either **manually in Runtime** (by activating modules in
 ![image](https://github.com/DevsDaddy/GameShield/assets/147835900/717a4735-93bb-4821-a72c-167b9a06f679)
 
 ### About
-[WIP]
+**The Memory Protection** module allows you to protect your application from external access to RAM. In this way you can organize a simple and fast protection against software like **CheatEngine**.
+
+This module includes <a href="https://github.com/DevsDaddy/GameShield/wiki/Secured-Types">SecuredTypes</a>, which serve as a protected island for basic types in your game or application.
 
 ### How it works
-[WIP]
+![image](https://github.com/DevsDaddy/GameShield/assets/147835900/dccfba9a-5e63-471d-9e84-a2a9f076faa7)
+
+**GameShield** and the **Memory Protection** module adds many basic types that, when a value is assigned or received, compare its real value to its encrypted value using simple symmetric encryption. You can also use this module to save your game data by combining it with the **Secured Game Saves** module.
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Memory-Protector">View Documentation</a>
 
@@ -27,10 +31,12 @@ You can connect modules either **manually in Runtime** (by activating modules in
 ![image](https://github.com/DevsDaddy/GameShield/assets/147835900/3349a8ad-c9f7-404f-a712-4308f6c1066f)
 
 ### About
-[WIP]
+The injection scanning module allows you to **protect your application from external access** when malware attempts to tamper with or inject its own libraries.
 
 ### How it works
-[WIP]
+![image](https://github.com/DevsDaddy/GameShield/assets/147835900/7d0a148f-0cd0-43c5-b765-e3b1a8a6ecde)
+
+During the application development process, you specify a list of valid libraries that will be used after the product is built. Thus, during the application build process, GameShield captures the internal hashes of the libraries and their build versions to scan for spoofing at runtime or at startup.
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Injection-Scanner">View Documentation</a>
 
