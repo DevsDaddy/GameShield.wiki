@@ -1,8 +1,12 @@
 <a href="https://github.com/DevsDaddy/GameShield/wiki/">![Welcome to GameShield Wiki](https://github.com/DevsDaddy/GameShield/blob/wiki_visuals/docsHeader.png?raw=true)</a>
 
 # GameShield Modules
-[WIP]
+**GameShield for Unity** uses a modular architecture that allows you to connect/disconnect only the components necessary for your application, such as **Memory Protection**, **SpeedHack Detector** and others.
 
+You can connect modules either **manually in Runtime** (by activating modules in code) or **automatically** by selecting what you need **using Setup Wizzard**.
+
+**Connecting modules in Setup Wizzard is easier than it seems:**<br/>
+![Setup Wizzard](https://github.com/DevsDaddy/GameShield/blob/wiki_visuals/wizzard.jpg?raw=true)
 
 ***
 
