@@ -46,10 +46,12 @@ During the application development process, you specify a list of valid librarie
 ![image](https://github.com/DevsDaddy/GameShield/assets/147835900/4c372f3d-7acb-4d13-a085-30f66911eacc)
 
 ### About
-[WIP]
+The **Secured Saves** module allows you to store your data on the user's device in encrypted form. It is also recommended to use it together with **Memory Protector** - which simplifies working with objects in memory.
 
 ### How it works
-[WIP]
+![image](https://github.com/DevsDaddy/GameShield/assets/147835900/7a7036db-f488-4f6d-8717-9042a25609cc)
+
+Module serialize your objects using **JSON and Encryption Providers** such as **AES, DES, and other popular encryption methods** available to you. The module uses the Unity Crypto Library, which is already included in **GameShield**. Standard .Net methods are used for serialization/deserialization to files
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Secured-Game-Saves">View Documentation</a>
 
@@ -59,10 +61,12 @@ During the application development process, you specify a list of valid librarie
 ![image](https://github.com/DevsDaddy/GameShield/assets/147835900/726e7a29-520f-42b7-89b7-d1b4eb645d98)
 
 ### About
-[WIP]
+This module allows you to track the tick rate in the game and compare it to the actual CPU tick time that has passed on the device to detect game speed spoofing - aka SpeedHack Cheat. When detected, it sends an event.
 
 ### How it works
-[WIP]
+![image](https://github.com/DevsDaddy/GameShield/assets/147835900/0cbf8686-bd89-4ff5-a24f-c9314610a6fb)
+
+At each interval, the module checks how many game ticks and real device ticks have passed, requesting a specific number of ticks per interval from the processor. This allows you to synchronize Update in Unity and lets you know where the speed has changed.
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/SpeedHack-Detector">View Documentation</a>
 
