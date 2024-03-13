@@ -76,10 +76,12 @@ At each interval, the module checks how many game ticks and real device ticks ha
 ![image](https://github.com/DevsDaddy/GameShield/assets/147835900/94dbe154-74b8-483e-9526-63b3f385c037)
 
 ### About
-[WIP]
+**Teleport Detector** is a small module that allows you to compare the speed and position of targets to the maximum allowed values to check for possible player teleportation. Works well in conjunction with **SpeedHack Detector**.
 
 ### How it works
-[WIP]
+![image](https://github.com/DevsDaddy/GameShield/assets/147835900/a49c5195-527d-4c19-bf63-d353aecf2b5e)
+
+The detector checks the distance of positions between ticks of a game cycle to make sure that it is not greater than the maximum allowed distance for that tick. The check is based on the formula of the distance between two vectors and the maximum speed variable. It also supports tracking multiple targets in the game.
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Teleport-Detector">View Documentation</a>
 
@@ -89,10 +91,10 @@ At each interval, the module checks how many game ticks and real device ticks ha
 ![image](https://github.com/DevsDaddy/GameShield/assets/147835900/df907a53-940f-4914-8e04-6516ddce7162)
 
 ### About
-[WIP]
+This module allows you to use physics simulation to check the presence of Wallhack in the game. It simulates the behavior of both **Rigidbody** and **Character Controller** for both types of player controllers
 
 ### How it works
-[WIP]
+When passing the next physics tick - check modules are created on the basis of **Rigidbody and Character Controller**, if these components were detected a change in Velocity on the Z-axis more than the maximum allowable value, then most likely **WallHack was used**.
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/WallHack-Detector">View Documentation</a>
 
@@ -102,10 +104,7 @@ At each interval, the module checks how many game ticks and real device ticks ha
 ![image](https://github.com/DevsDaddy/GameShield/assets/147835900/1d3f3b6e-2e4a-4326-a939-ceb3de07ea6a)
 
 ### About
-[WIP]
-
-### How it works
-[WIP]
+This module checks the system time by comparing it with the network time to see if the time in the game has been rewound. It also checks local time rewind from the previous value. The server of choice is used for operation. You can also run your own time check server.
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Time-Skip-Detector">View Documentation</a>
 
@@ -115,10 +114,7 @@ At each interval, the module checks how many game ticks and real device ticks ha
 ![image](https://github.com/DevsDaddy/GameShield/assets/147835900/8f9402e6-8bf9-4844-9ee1-52daecc7240a)
 
 ### About
-[WIP]
-
-### How it works
-[WIP]
+This simple module allows you to run client captcha when you suspect a game using automated scripts. To do this, the user will be given a small task after which you can give them a reward for completing it.
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Rewarded-Captcha">View Documentation</a>
 
@@ -128,10 +124,7 @@ At each interval, the module checks how many game ticks and real device ticks ha
 ![image](https://github.com/DevsDaddy/GameShield/assets/147835900/805ac9d0-9984-4337-9395-5590c96859c5)
 
 ### About
-[WIP]
-
-### How it works
-[WIP]
+This module is a **wrapper over Unity Web Request** - it handles encrypted data both sending and receiving. It uses one of the crypto providers of your choice, which will perform encryption/decryption. It uses **Unity Crypto Library** already embedded in GameShield for its operation.
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Secured-Web-Request">View Documentation</a>
 
@@ -141,10 +134,7 @@ At each interval, the module checks how many game ticks and real device ticks ha
 ![image](https://github.com/DevsDaddy/GameShield/assets/147835900/bb169501-e886-44ad-8162-0fb64a2e01ec)
 
 ### About
-[WIP]
-
-### How it works
-[WIP]
+With this module you can receive cheating reports, as well as display a contact form to contact you if something goes wrong. Also user can generate a report about cheating of other players and send it to you. The server side example are included in GameShield.
 
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Cheating-Reporting">View Documentation</a>
 
