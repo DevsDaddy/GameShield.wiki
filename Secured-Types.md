@@ -3,6 +3,13 @@
 ## About Secured Types
 **Secured Types** allow you to hide the **real value of variables from users** in memory by embedding **symmetric encryption** in **basic types**. In turn, Memory Detector reports on attempts to swap values, because each assignment checks the real and fake value of the variable.
 
+**Usage:**
+```csharp
+SecuredInt myInt = 32; // Yeah, it's that simple. Now you can use it in your game objects / serialization
+```
+
+**Note! Turn-On Memory Protector to get events of cheating detection for any secured type!**
+
 ## Available Types
 **Currently Available Secured Types:**
 - **SecuredInt** (Int);
