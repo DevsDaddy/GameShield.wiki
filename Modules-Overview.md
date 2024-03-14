@@ -126,6 +126,8 @@ This simple module allows you to run client captcha when you suspect a game usin
 ### About
 This module is a **wrapper over Unity Web Request** - it handles encrypted data both sending and receiving. It uses one of the crypto providers of your choice, which will perform encryption/decryption. It uses **Unity Crypto Library** already embedded in GameShield for its operation.
 
+![image](https://github.com/DevsDaddy/GameShield/assets/147835900/a5844562-1aad-4662-92e2-9e42736163b9)
+
 <a href="https://github.com/DevsDaddy/GameShield/wiki/Secured-Web-Request">View Documentation</a>
 
 ***
