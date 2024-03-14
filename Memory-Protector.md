@@ -10,6 +10,19 @@ This module includes [SecuredTypes](https://github.com/DevsDaddy/GameShield/wiki
 ## Get Started
 You can provide auto-configuration using <a href="https://github.com/DevsDaddy/GameShield/wiki/Modules-Overview#gameshield-modules">Setup Wizzard</a> or setup module manual:
 ```csharp
+// Initialize Module
+Core.GameShield.Main.AddModule<MemoryProtector>();
+
+// Get Module for API Requests
+Core.GameShield.Main.GetModule<MemoryProtector>().PauseDetector(true);
+```
+
+**Unified for all modules Cheating Detection Event:**
+```csharp
+// Get Information when cheating detected
+EventMessenger.Main.Subscribe<SecurityWarningPayload>(payload => {
+    // Work with payload
+});
 ```
 
 ## API Reference
