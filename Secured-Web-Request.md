@@ -3,6 +3,8 @@
 ## About Module
 This module is a wrapper over Unity Web Request - it handles encrypted data both sending and receiving. It uses one of the crypto providers of your choice, which will perform encryption/decryption. It uses Unity Crypto Library already embedded in GameShield for its operation.
 
+![image](https://github.com/DevsDaddy/GameShield/assets/147835900/3530dc5b-b874-40d8-9654-b44208b12e97)
+
 ## Get Started
 You can provide auto-configuration using <a href="https://github.com/DevsDaddy/GameShield/wiki/Modules-Overview#gameshield-modules">Setup Wizzard</a> or setup module manual:
 ```csharp
