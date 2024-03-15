@@ -3,6 +3,10 @@
 ## Welcome to Unity Game Shield Documentation
 **GameShield** is a complete suite of tools to protect your games and applications on Unity. It includes many ready-to-use modules, is easy to install and configure, and will be useful for both small projects and large games.
 
+## Join Community
+- <a href="https://discord.gg/xuNTKRDebx">Discord Community</a>
+- <a href="https://boosty.to/devsdaddy">Buy me a Beer (Boosty)</a>
+
 ❓**Why GameShield?**<br/>
 🔸Easy to install (only 4 steps basic installation);<br/>
 🔸Easy to configure each module;<br/>
