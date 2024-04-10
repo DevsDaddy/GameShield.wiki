@@ -5,7 +5,28 @@
 ## Get Started
 You can provide auto-configuration using <a href="https://github.com/DevsDaddy/GameShield/wiki/Modules-Overview#gameshield-modules">Setup Wizzard</a> or setup module manual:
 ```csharp
+// Initialize Module
+Core.GameShield.Main.AddModule<RewardedCaptcha>();
+
+// Get Module for API Requests
+Core.GameShield.Main.GetModule<RewardedCaptcha>().PauseDetector(true);
 ```
+
+**Request Rewarded Captcha using Event:**
+```csharp
+
+```
+
+**Unified for all modules Cheating Detection Event:**
+```csharp
+// Get Information when cheating detected
+EventMessenger.Main.Subscribe<SecurityWarningPayload>(payload => {
+    // Work with payload
+});
+```
+
+**See Demo Example to learn how to use Captcha UI (CaptchaView.prefab):**<br/>
+
 
 ## API Reference
 **This module provide IShieldModule interface methods with own functional extension:**
