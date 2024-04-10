@@ -43,6 +43,4 @@ public class ReportData
 **Or just see the example scene (ReportView.prefab):**<br/>
 ![Cheat Reporting Example Scene](https://github.com/DevsDaddy/GameShield/assets/147835900/28b920b3-a400-4266-b481-f4bc9504e2e8)
 
-## API Reference
-
 ![GameShield Wiki](https://github.com/DevsDaddy/GameShield/blob/wiki_visuals/footerImage.png?raw=true)
