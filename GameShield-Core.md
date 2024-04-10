@@ -56,6 +56,18 @@ Core.GameShield.Main.AddModule<MemoryProtector>();
       <td>LoadConfig</td>
       <td>Load Configuration with Rewrite and Force Modules Reload (if it needs)</td>
    </tr>
+   <tr>
+      <td>PauseAllModules</td>
+      <td>Pause Detection for All Modules</td>
+   </tr>
+   <tr>
+      <td>StartAllModules</td>
+      <td>Unpause / Start All Detection Modules</td>
+   </tr>
+   <tr>
+      <td>ToggleAllModulesDetection</td>
+      <td>Pause / Unpause All Detection Modules</td>
+   </tr>
 </table>
 
 ## Core Events
