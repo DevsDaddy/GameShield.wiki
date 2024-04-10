@@ -141,6 +141,10 @@ You can read <a href="https://github.com/DevsDaddy/UnityEventFramework">about Ev
       <td>SecurityModulePause</td>
       <td>Fired when some security module is paused</td>
    </tr>
+   <tr>
+      <td>GetPausedDetectorsCount</td>
+      <td>Get Number of Paused Detectors</td>
+   </tr>
 </table>
 
 ![GameShield Wiki](https://github.com/DevsDaddy/GameShield/blob/wiki_visuals/footerImage.png?raw=true)
