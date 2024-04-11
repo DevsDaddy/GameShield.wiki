@@ -63,6 +63,18 @@ EventMessenger.Main.Subscribe<SecurityWarningPayload>(payload => {
       <td>Check if current module is paused</td>
    </tr>
    <tr>
+      <td>GenerateCaptchaData</td>
+      <td>Generates an Array of Captcha orders (required and presented)</td>
+   </tr>
+   <tr>
+      <td>GetData</td>
+      <td>Get current captcha data</td>
+   </tr>
+   <tr>
+      <td>IsRightOrder</td>
+      <td>Compare an array of clicks with required clicks order generated at captcha data</td>
+   </tr>
+   <tr>
       <td>GetModuleInfo</td>
       <td>Get Current Module info (used in assemblies searching)</td>
    </tr>
