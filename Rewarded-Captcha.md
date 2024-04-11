@@ -40,7 +40,7 @@ EventMessenger.Main.Subscribe<SecurityWarningPayload>(payload => {
 ```
 
 **See Demo Example to learn how to use Captcha UI (CaptchaView.prefab):**<br/>
-
+![image](https://github.com/DevsDaddy/GameShield/assets/147835900/cb2d8af7-9b97-4d7c-abc0-d6507e2e8c9c)
 
 ## API Reference
 **This module provide IShieldModule interface methods with own functional extension:**
